@@ -1,0 +1,12 @@
+:root { color-scheme: light; font: 16px system-ui, sans-serif; color: #292925; background: #f8f7f3; }
+* { box-sizing: border-box; }
+body { min-height: 100vh; min-height: 100dvh; margin: 0; padding: 20px; display: grid; place-items: center; }
+main { width: min(100%, 400px); border: 1px solid #e6e2da; border-radius: 16px; padding: 24px; background: #fffdf9; }
+img { border-radius: 10px; }
+h1 { font-family: Georgia, serif; margin: 12px 0 19px; }
+form { display: grid; gap: 8px; }
+label { font-weight: 650; }
+input, button { min-height: 44px; padding: 8px 12px; border: 1px solid #d0cbc0; border-radius: 8px; font: inherit; }
+button { background: #a63d35; color: white; font-weight: 650; border-color: transparent; cursor: pointer; }
+button:disabled { cursor: wait; opacity: .75; }
+#unlock-status { margin: 0; color: #6a3d30; font-size: .88rem; }

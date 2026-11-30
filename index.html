@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f7f3">
+  <meta name="robots" content="noindex">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="./icon-192.png">
+  <link rel="stylesheet" href="./unlock.css">
+  <title>Unlock travel planner</title>
+  <main>
+    <img width="48" height="48" src="./icon-192.png" alt="">
+    <h1>Unlock travel planner</h1>
+    <form id="unlock">
+      <label for="password">Planner password</label>
+      <input id="password" type="password" autocomplete="current-password" required>
+      <button type="submit">Unlock planner</button>
+      <p id="unlock-status" role="status"></p>
+    </form>
+  </main>
+  <script type="module" src="./unlock.js"></script>
+</html>
