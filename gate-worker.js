@@ -1,4 +1,4 @@
-const bundleName = 'planner-2bb1d8932a49efc0.bin'
+const bundleName = 'planner-4e10b64f613b3529.bin'
 const cachePrefix = 'protected-trip-planner:' + self.registration.scope + ':'
 const cacheName = cachePrefix + bundleName
 const home = new URL(self.registration.scope)
